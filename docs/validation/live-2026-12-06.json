@@ -1,0 +1,110 @@
+{
+  "timestamp": "2026-12-06T21:04:22.254Z",
+  "durationSeconds": 30,
+  "markets": 40,
+  "books": 40,
+  "maxReady": 40,
+  "bookUpdates": 35562,
+  "checksumFailures": 0,
+  "scans": 59,
+  "positiveRouteObservations": 0,
+  "lastValidRoutes": 278,
+  "fees": {
+    "amount": 1000,
+    "cryptoBps": 80,
+    "fxBps": 20,
+    "bufferBps": 2,
+    "maxAge": 10000,
+    "maxLegs": 4,
+    "anchor": "EUR"
+  },
+  "prices": [
+    {
+      "symbol": "ETH/USD",
+      "bid": "1445.93",
+      "ask": "1445.94",
+      "ageMs": 50
+    },
+    {
+      "symbol": "EUR/USD",
+      "bid": "1.07956",
+      "ask": "1.07962",
+      "ageMs": 729
+    },
+    {
+      "symbol": "BTC/EUR",
+      "bid": "43149.8",
+      "ask": "43156.2",
+      "ageMs": 29
+    },
+    {
+      "symbol": "BTC/USD",
+      "bid": "46588.7",
+      "ask": "46588.8",
+      "ageMs": 29
+    },
+    {
+      "symbol": "USDC/EUR",
+      "bid": "0.9259",
+      "ask": "0.9260",
+      "ageMs": 4992
+    },
+    {
+      "symbol": "ETH/EUR",
+      "bid": "1339.18",
+      "ask": "1339.36",
+      "ageMs": 23
+    },
+    {
+      "symbol": "ETH/BTC",
+      "bid": "0.031040",
+      "ask": "0.031041",
+      "ageMs": 155
+    }
+  ],
+  "peak": {
+    "route": "EUR → USDC → USD → EUR",
+    "roi": -0.6619976434885322,
+    "grossRoi": -0.0035923473432730724,
+    "midRoi": 0.009904431743246178,
+    "pnl": -6.619976434885302,
+    "time": "2026-12-06T21:03:59.755Z"
+  },
+  "top": [
+    {
+      "route": "EUR → USDC → USD → EUR",
+      "roi": -0.6620224577733924,
+      "grossRoi": -0.003617216329965256,
+      "midRoi": 0.010367616398654356,
+      "pnl": -6.620224577733893
+    },
+    {
+      "route": "EUR → USD → USDC → EUR",
+      "roi": -0.6818188783362378,
+      "grossRoi": -0.02354430886176706,
+      "midRoi": -0.010366541635375981,
+      "pnl": -6.818188783362416
+    },
+    {
+      "route": "EUR → GBP → USDC → EUR",
+      "roi": -0.7788231893556596,
+      "grossRoi": -0.12119397377385877,
+      "midRoi": 0.038817704960503185,
+      "pnl": -7.788231893556599
+    },
+    {
+      "route": "EUR → GBP → USD → EUR",
+      "roi": -0.7825724022990421,
+      "grossRoi": -0.12497633257293472,
+      "midRoi": 0.016719518520913468,
+      "pnl": -7.825724022990471
+    },
+    {
+      "route": "EUR → USD → GBP → EUR",
+      "roi": -0.8114101763883275,
+      "grossRoi": -0.15400077167497805,
+      "midRoi": -0.016716723565213254,
+      "pnl": -8.114101763883241
+    }
+  ]
+}
