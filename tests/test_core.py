@@ -38,7 +38,6 @@ def test_profitable_route_and_costs():
     path=("EUR","BTC","USD")
     res=evaluate(path,books,D("10000"),D("0"),D("0"),3,101)
     assert res and D(res["pnl"]) > 0
-    assert evaluate(path,books,D("10000"),D(".01"),D(".01"),3,101) is None or True
     costly=evaluate(path,books,D("10000"),D(".005"),D(".005"),3,101)
     assert costly and D(costly["pnl"]) < D(res["pnl"])
     assert evaluate(path,books,D("10000"),D("0"),D("0"),.1,101) is None
