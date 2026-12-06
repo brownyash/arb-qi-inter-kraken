@@ -20,7 +20,7 @@ WS = "wss://ws.kraken.com/v2"
 def discover():
     exchange = ccxt.kraken({"enableRateLimit": True})
     markets = exchange.load_markets()
-    # Kraken v2 WS symbols use XBT while CCXT normalizes to BTC.
+    # Kraken WebSocket v2 uses BTC (not legacy XBT).
     allowed = {}
     for symbol, m in markets.items():
         if not m.get("active", True) or not m.get("spot", False) or ":" in symbol:
@@ -29,7 +29,7 @@ def discover():
             continue
         if m["quote"] not in {"BTC","ETH","EUR","USD","USDC","USDT","GBP"}:
             continue
-        ws_name = symbol.replace("BTC", "XBT")
+        ws_name = symbol
         allowed[ws_name] = {"base": m["base"], "quote": m["quote"]}
     return allowed
 
